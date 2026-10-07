@@ -1,0 +1,19 @@
+[project]
+name = "fastapi-postgres-resaapi"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "jolgo", email = "jlgo60@hotmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi[standard]>=0.142.2",
+]
+
+# Como se elemino la carpeta src , asi mismo se debe 
+#eliminar [build-system] y [project.scripts], y se agregar package = false.
+# Las dependencias se siguen instalando en .venv con uv add.
+
+[tool.uv]
+package = false
