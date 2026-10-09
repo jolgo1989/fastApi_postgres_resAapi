@@ -1,6 +1,6 @@
-from sqlalchemy import  Table, Column
+from sqlalchemy import Table, Column
 from sqlalchemy.types import Integer, String
-from app.config.db import meta , engine
+from app.config.db import meta, engine
 
 user_table = Table(
     "users",
