@@ -1,5 +1,6 @@
 from fastapi import FastAPI
-from app.routes.user import get_users, router as user
+
+from app.routes.user import router as user_router
 
 app = FastAPI()
-app.include_router(user)
+app.include_router(user_router)
