@@ -11,6 +11,7 @@ class UserBase(BaseModel):
 
     No incluye 'id' porque lo genera automáticamente la base de datos.
     """
+
     name: str
     email: EmailStr
     password: str
@@ -28,6 +29,7 @@ class UserOut(BaseModel):
     - name:  nombre del usuario.
     - email: correo del usuario.
     """
+
     id: int
     name: str
     email: EmailStr
